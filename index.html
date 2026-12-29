@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Useful Offline PC Tools — PATI. No Noise. Just Learning.</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        min-height: 100vh;
+        background: radial-gradient(circle at top, #132245, #050814 68%);
+        color: #f8fafc;
+        font-family: "Segoe UI", system-ui, sans-serif;
+        padding: 40px 22px 64px;
+      }
+      .wrap {
+        max-width: 1060px;
+        margin: 0 auto;
+        display: grid;
+        gap: 28px;
+      }
+      .hero {
+        text-align: center;
+        display: grid;
+        gap: 10px;
+        justify-items: center;
+      }
+      .pill {
+        padding: 5px 14px;
+        border-radius: 999px;
+        font:
+          800 11px Consolas,
+          monospace;
+        background: rgba(52, 211, 153, 0.16);
+        color: #34d399;
+        letter-spacing: 1.4px;
+      }
+      h1 {
+        font-size: clamp(28px, 5vw, 44px);
+        letter-spacing: -1px;
+      }
+      .hero p {
+        color: #94a3b8;
+        font-size: 15.5px;
+        max-width: 640px;
+        line-height: 1.6;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
+        gap: 16px;
+      }
+      .tool-card {
+        background: rgba(15, 23, 46, 0.92);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-top: 3.5px solid var(--accent);
+        border-radius: 16px;
+        padding: 20px;
+        display: grid;
+        gap: 10px;
+        align-content: space-between;
+        transition:
+          transform 0.2s,
+          border-color 0.2s;
+      }
+      .tool-card:hover {
+        transform: translateY(-4px);
+        border-color: var(--accent);
+      }
+      .num {
+        font:
+          800 11px Consolas,
+          monospace;
+        color: var(--accent);
+        letter-spacing: 1.4px;
+      }
+      .tool-card h2 {
+        font-size: 18px;
+        line-height: 1.3;
+      }
+      .tool-card p {
+        color: #94a3b8;
+        font-size: 13.5px;
+        line-height: 1.5;
+      }
+      .card-actions {
+        display: flex;
+        gap: 9px;
+        margin-top: 8px;
+      }
+      .btn-open,
+      .btn-dl {
+        flex: 1;
+        text-align: center;
+        text-decoration: none;
+        padding: 9px 10px;
+        border-radius: 10px;
+        font-size: 12.5px;
+        font-weight: 800;
+      }
+      .btn-open {
+        background: var(--accent);
+        color: #05101c;
+      }
+      .btn-dl {
+        background: #162242;
+        color: #cbd5e1;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+      }
+      .btn-dl:hover {
+        color: #ffffff;
+        border-color: var(--accent);
+      }
+      footer {
+        text-align: center;
+        color: #64748b;
+        font-size: 12.5px;
+        padding-top: 18px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="hero">
+        <span class="pill"
+          >100% OFFLINE · ZERO INSTALLS · SINGLE-FILE HTML</span
+        >
+        <h1>Useful Offline PC Tools</h1>
+        <p>
+          Everyday privacy-first desktop utilities built in pure HTML5, CSS3,
+          and JavaScript. Open any tool right here, or download a single
+          <code>.html</code> file and double-click it on your laptop forever—no
+          accounts, no servers, no subscriptions.
+        </p>
+      </header>
+
+      <section class="grid">
+        <article class="tool-card" style="--accent: #38bdf8">
+          <span class="num">TOOL 01</span>
+          <h2>Offline Photo Compressor & Resizer</h2>
+          <p>
+            Shrink 4MB photos under 200KB locally via Canvas — zero uploads.
+          </p>
+          <div class="card-actions">
+            <a class="btn-open" href="tools/01-photo-compressor.html"
+              >▶ Open Tool</a
+            >
+            <a
+              class="btn-dl"
+              href="tools/01-photo-compressor.html"
+              download="01-photo-compressor.html"
+              >⬇ Download .html</a
+            >
+          </div>
+        </article>
+        <!-- <article class="tool-card" style="--accent: #fb7185">
+          <span class="num">TOOL 02</span>
+          <h2>No-Watermark Desktop Screen Recorder</h2>
+          <p>
+            Record any screen, window, or tab with system/mic audio locally.
+          </p>
+          <div class="card-actions">
+            <a class="btn-open" href="tools/02-screen-recorder.html"
+              >▶ Open Tool</a
+            >
+            <a
+              class="btn-dl"
+              href="tools/02-screen-recorder.html"
+              download="02-screen-recorder.html"
+              >⬇ Download .html</a
+            >
+          </div>
+        </article>
+        <article class="tool-card" style="--accent: #34d399">
+          <span class="num">TOOL 03</span>
+          <h2>Personal Expense Tracker + Excel CSV</h2>
+          <p>
+            Auto-saves spending in localStorage and exports clean Excel .csv
+            files.
+          </p>
+          <div class="card-actions">
+            <a class="btn-open" href="tools/03-expense-tracker.html"
+              >▶ Open Tool</a
+            >
+            <a
+              class="btn-dl"
+              href="tools/03-expense-tracker.html"
+              download="03-expense-tracker.html"
+              >⬇ Download .html</a
+            >
+          </div>
+        </article>
+        <article class="tool-card" style="--accent: #a78bfa">
+          <span class="num">TOOL 04</span>
+          <h2>Instant Bill & Invoice PDF Maker</h2>
+          <p>
+            Click-to-edit rows, auto tax math & crisp @media print PDF export.
+          </p>
+          <div class="card-actions">
+            <a class="btn-open" href="tools/04-invoice-pdf-maker.html"
+              >▶ Open Tool</a
+            >
+            <a
+              class="btn-dl"
+              href="tools/04-invoice-pdf-maker.html"
+              download="04-invoice-pdf-maker.html"
+              >⬇ Download .html</a
+            >
+          </div>
+        </article>
+        <article class="tool-card" style="--accent: #22d3ee">
+          <span class="num">TOOL 05</span>
+          <h2>Deep-Focus Desk (Timer + Rain Noise)</h2>
+          <p>
+            Pomodoro timer, task list & real-time Web Audio rain noise — zero
+            ads.
+          </p>
+          <div class="card-actions">
+            <a class="btn-open" href="tools/05-focus-rain-desk.html"
+              >▶ Open Tool</a
+            >
+            <a
+              class="btn-dl"
+              href="tools/05-focus-rain-desk.html"
+              download="05-focus-rain-desk.html"
+              >⬇ Download .html</a
+            >
+          </div>
+        </article>
+        <article class="tool-card" style="--accent: #fbbf24">
+          <span class="num">TOOL 06</span>
+          <h2>Offline Sticky Notes & Quick Vault</h2>
+          <p>
+            Color-coded auto-saved cards, instant search & 1-click .txt backup.
+          </p>
+          <div class="card-actions">
+            <a class="btn-open" href="tools/06-sticky-notes.html"
+              >▶ Open Tool</a
+            >
+            <a
+              class="btn-dl"
+              href="tools/06-sticky-notes.html"
+              download="06-sticky-notes.html"
+              >⬇ Download .html</a
+            >
+          </div>
+        </article>
+        <article class="tool-card" style="--accent: #f472b6">
+          <span class="num">TOOL 07</span>
+          <h2>Private Offline Password Generator</h2>
+          <p>
+            Hardware-grade crypto.getRandomValues() passwords + entropy meter.
+          </p>
+          <div class="card-actions">
+            <a class="btn-open" href="tools/07-password-generator.html"
+              >▶ Open Tool</a
+            >
+            <a
+              class="btn-dl"
+              href="tools/07-password-generator.html"
+              download="07-password-generator.html"
+              >⬇ Download .html</a
+            >
+          </div>
+        </article>
+        <article class="tool-card" style="--accent: #38bdf8">
+          <span class="num">TOOL 08</span>
+          <h2>Personal Offline Browser Startpage</h2>
+          <p>
+            Custom greeting clock, persistent top-3 goals, links & instant calc.
+          </p>
+          <div class="card-actions">
+            <a class="btn-open" href="tools/08-personal-startpage.html"
+              >▶ Open Tool</a
+            >
+            <a
+              class="btn-dl"
+              href="tools/08-personal-startpage.html"
+              download="08-personal-startpage.html"
+              >⬇ Download .html</a
+            >
+          </div>
+        </article>
+        <article class="tool-card" style="--accent: #34d399">
+          <span class="num">TOOL 09</span>
+          <h2>Video & Audio Local / Stream Player</h2>
+          <p>
+            Floating PiP Video Cinema + Audio Stream Deck with Bass EQ & FFT.
+          </p>
+          <div class="card-actions">
+            <a class="btn-open" href="tools/09-media-stream-player.html"
+              >▶ Open Tool</a
+            >
+            <a
+              class="btn-dl"
+              href="tools/09-media-stream-player.html"
+              download="09-media-stream-player.html"
+              >⬇ Download .html</a
+            >
+          </div>
+        </article>
+        <article class="tool-card" style="--accent: #00ff41">
+          <span class="num">TOOL 10</span>
+          <h2>Live Audio &amp; Retro Radio Player</h2>
+          <p>
+            Winamp/Win95 LCD radio deck with HLS/MP3 Smart Cache, Radio Browser
+            API, Favorites &amp; Sleep Timer.
+          </p>
+          <div class="card-actions">
+            <a class="btn-open" href="tools/10-live-radio-player.html"
+              >▶ Open Tool</a
+            >
+            <a
+              class="btn-dl"
+              href="tools/10-live-radio-player.html"
+              download="10-live-radio-player.html"
+              >⬇ Download .html</a
+            >
+          </div>
+        </article> -->
+      </section>
+
+      <footer>
+        Pure Vanilla HTML5 · CSS3 · JavaScript — MIT Licensed · Runs 100%
+        locally in your browser
+      </footer>
+    </main>
+  </body>
+</html>
